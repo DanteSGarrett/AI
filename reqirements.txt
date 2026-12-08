@@ -10,3 +10,5 @@ gymnasium
 gymnasium[atari]
 ale-py
 autorom[accept-rom-license]
+
+pip-system-certs

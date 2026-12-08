@@ -220,3 +220,4 @@ __marimo__/
 
 *.csv
 .venv/
+/Semester1/Unit3/api_key.py
